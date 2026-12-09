@@ -30,7 +30,47 @@ In Development.
 
 ## Dashboard Preview
 
-![TCS Stock Market Dashboard](screenshots/dashboard.png)
+### Screenshot 1
+![Dashboard 1](screenshots/dashboard.png)
+
+### Screenshot 2
+![Dashboard 2](screenshots/dashboard%20(1).png)
+
+### Screenshot 3
+![Dashboard 3](screenshots/dashboard%20(2).png)
+
+### Screenshot 4
+![Dashboard 4](screenshots/dashboard%20(3).png)
+
+### Screenshot 5
+![Dashboard 5](screenshots/dashboard%20(4).png)
+
+### Screenshot 6
+![Dashboard 6](screenshots/dashboard%20(5).png)
+
+### Screenshot 7
+![Dashboard 7](screenshots/dashboard%20(6).png)
+
+### Screenshot 8
+![Dashboard 8](screenshots/dashboard%20(7).png)
+
+### Screenshot 9
+![Dashboard 9](screenshots/dashboard%20(8).png)
+
+### Screenshot 10
+![Dashboard 10](screenshots/dashboard%20(9).png)
+
+### Screenshot 11
+![Dashboard 11](screenshots/dashboard%20(10).png)
+
+### Screenshot 12
+![Dashboard 12](screenshots/dashboard%20(11).png)
+
+### Screenshot 13
+![Dashboard 13](screenshots/dashboard%20(12).png)
+
+### Screenshot 14
+![Dashboard 14](screenshots/dashboard%20(13).png)
 
 ## Disclaimer
 This project is for educational and research purposes only. Stock market predictions are uncertain and should not be considered financial advice.
