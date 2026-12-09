@@ -28,6 +28,10 @@ The project uses Python, Data Analysis, Data Visualization, and Machine Learning
 ## Project Status
 In Development.
 
+## Dashboard Preview
+
+![TCS Stock Market Dashboard](screenshots/dashboard.png)
+
 ## Disclaimer
 This project is for educational and research purposes only. Stock market predictions are uncertain and should not be considered financial advice.
 
